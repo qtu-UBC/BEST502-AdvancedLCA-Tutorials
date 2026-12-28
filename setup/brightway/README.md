@@ -17,6 +17,8 @@ This will:
 
 ---
 ## 🧪 If you're setting up **locally**
+**Step-by-step cheat sheets:** [Mac](BEST502_Brightway_Mac_Local_Setup_Cheat_Sheet_v2.docx) | [Windows](BEST502_Brightway_Windows_Local_Setup_Cheat_Sheet.docx)
+
 ### Step 1: Install Anaconda (Required)
 
 Installation of the Brightway environment depends on **Anaconda (or Miniconda)**  
