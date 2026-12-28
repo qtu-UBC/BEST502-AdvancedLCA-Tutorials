@@ -20,4 +20,5 @@ dependencies:
     - ecoinvent_interface==2.4.1 # https://anaconda.org/cmutel/ecoinvent_interface/files
     - pint
     - peewee<4
+    - premise==2.3.9 # also installs wurst; newer versions need Python 3.12+
     # - pypardiso
